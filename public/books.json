@@ -1,0 +1,5 @@
+[
+{ "id": "B001", "title": "Intro to Algorithms", "author": "Cormen", "isbn": "9780262033848", "category": "CS", "available": true },
+{ "id": "B002", "title": "Design Patterns", "author": "Gamma", "isbn": "9780201633610", "category": "CS", "available": true },
+{ "id": "B003", "title": "Clean Code", "author": "Robert C. Martin", "isbn": "9780132350884", "category": "Software", "available": true }
+]
